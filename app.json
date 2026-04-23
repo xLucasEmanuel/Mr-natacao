@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "MR Natação",
+    "slug": "mr-natacao",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#060F1E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.marcelarayane.natacao"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#060F1E"
+      },
+      "package": "com.marcelarayane.natacao"
+    },
+    "plugins": [
+      [
+        "@react-native-async-storage/async-storage",
+        { "excludeSessionStorageFromAndroidBackup": true }
+      ]
+    ]
+  }
+}
