@@ -19,11 +19,11 @@
       },
       "package": "com.marcelarayane.natacao"
     },
-    "plugins": [
-      [
-        "@react-native-async-storage/async-storage",
-        { "excludeSessionStorageFromAndroidBackup": true }
-      ]
-    ]
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "11619e9d-d8d7-48c9-acf2-21984cbace84"
+      }
+    }
   }
 }
