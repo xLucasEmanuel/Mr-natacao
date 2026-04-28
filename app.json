@@ -7,23 +7,34 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
       "backgroundColor": "#060F1E"
     },
-    "ios": {
-      "supportsTablet": false,
-      "bundleIdentifier": "com.marcelarayane.natacao"
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#060F1E"
-      },
-      "package": "com.marcelarayane.natacao"
-    },
-    "plugins": [],
     "extra": {
       "eas": {
-        "projectId": "11619e9d-d8d7-48c9-acf2-21984cbace84"
+        "projectId": "78309200-eb50-4ae7-a372-0cfb03657add"
       }
+    },
+    "android": {
+      "package": "com.xlucasemanuel.mrnatacao"
     }
-  }
+  },
+  "ios": {
+    "supportsTablet": false,
+    "bundleIdentifier": "com.marcelarayane.natacao"
+  },
+  "android": {
+    "adaptiveIcon": {
+      "backgroundColor": "#060F1E"
+    },
+    "package": "com.marcelarayane.natacao"
+  },
+  "plugins": [],
+  "extra": {
+    "eas": {
+      "projectId": "78309200-eb50-4ae7-a372-0cfb03657add"
+    }
+  },
+  "owner": "xlucasemanuel"
 }
